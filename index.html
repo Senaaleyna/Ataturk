@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Mustafa Kemal Atatürk</title>
+
+<style>
+body{
+    font-family: Arial;
+    background:#f5f5f5;
+    text-align:center;
+    margin:40px;
+}
+
+h1{
+    color:#b30000;
+}
+
+.kutu{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    width:60%;
+    margin:auto;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+/* FOTOĞRAF */
+img{
+    width:250px;
+    border-radius:10px;
+    margin:20px 0;
+}
+
+button{
+    margin-top:20px;
+    padding:10px 15px;
+    background:#b30000;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#800000;
+}
+
+#detay{
+    margin-top:20px;
+    font-size:16px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>Mustafa Kemal Atatürk</h1>
+
+<div class="kutu">
+
+<!-- FOTOĞRAF EKLEME -->
+<img src="ataturk.jpg" alt="Atatürk">
+
+<p>
+Mustafa Kemal Atatürk, Türkiye Cumhuriyeti'nin kurucusu ve ilk Cumhurbaşkanıdır.
+</p>
+
+<p>
+1881 yılında Selanik'te doğmuş, askeri ve siyasi başarıları ile Türk milletine liderlik etmiştir.
+</p>
+
+<button onclick="detayGoster()">Daha Fazla Bilgi</button>
+
+<p id="detay"></p>
+
+</div>
+
+<script>
+
+function detayGoster(){
+document.getElementById("detay").innerHTML = 
+"Atatürk, Kurtuluş Savaşı'nı başarıyla yönetmiş ve modern Türkiye Cumhuriyeti'ni kurmuştur. Eğitim, hukuk ve sosyal alanlarda birçok reform gerçekleştirmiştir.";
+}
+
+</script>
+
+</body>
+</html>
